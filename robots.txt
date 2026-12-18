@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clara-tecnologias-bb4e.onrender.com/sitemap.xml
